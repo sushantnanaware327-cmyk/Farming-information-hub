@@ -1,0 +1,8 @@
+{
+  "name": "Farming Information App",
+  "description": "Comprehensive farming information app featuring crop cultivation guides, plant disease diagnostics, soil NPK calculators, and seasonal crop planning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
